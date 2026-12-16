@@ -1,8 +1,54 @@
 img{
-    margin-left:35%;
-    margin-top:5%;
+    margin-left: 42%;
+    margin-top:10%;
 }
 
 body {
     background-color: #1A8831;
 }
+.boton1 {
+  text-align: right;
+}
+
+.boton {
+  background-color: #ffd700; 
+  color: #000000;            
+  text-decoration: none;     
+  padding: 6px 12px;        
+  border-radius: 5px;        
+    
+  font-family: monospace, sans-serif;
+}
+.boton2 {
+  text-decoration: none;
+  text-align: right;
+  margin-top: 1%;
+  background-color: #ffd700;    
+  color: #000000;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+.boton3 {
+  text-decoration: none;
+  background-color: #ffd700;
+  color: #000000;
+  padding: 6px 12px;
+    border-radius: 5px;
+ margin-left: 50%;
+ 
+}
+
+.boton4 {
+  text-decoration: none;
+  background-color: #ffd700;
+  color: #000000;
+  padding: 6px 12px;
+    border-radius: 5px;
+ margin-left: 49%;
+ margin-top: 20px;
+ display: inline-block;
+margin-top: 15px;
+ 
+}   
+
+
