@@ -55,7 +55,11 @@ input {
     width: 100%;
     padding: 10px;
    margin:0 auto;
+<<<<<<< HEAD
    margin-top: 20px;
+=======
+   margin-top: 30px;
+>>>>>>> 18be2fd77b802a11c3da58b30caf82d6cd96b52d
   box-sizing: border-box;
     margin-bottom: 10px;
     border: none;
