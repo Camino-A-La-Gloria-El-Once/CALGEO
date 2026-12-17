@@ -35,6 +35,7 @@ h2 {
     font-family: monospace, sans-serif;
     background-color: #21541d;
 }
+
 .Registro input {
     margin: 0;
 }
@@ -44,6 +45,12 @@ h2 {
 .Registro .username {
     margin: 0 0 10px 0;
 }
+
+
+.password {
+    margin-top: 50px;
+}
+
 input {
     background: transparent;
     border: none;
@@ -52,14 +59,19 @@ input {
     width: 100%;
     font-family: monospace;
 }
-.ENTRAR {
+
+.ENTRAR a{
     margin-top: 25px;
 }
 .tienes {
-    position: absolute;
-    top: 93%;
-    margin-left: 51.5%;
+    text-align:right;
+    margin-top: 10px;
+    margin-bottom: 15px;
 }
+
 .tienes a {
-    color: rgb(253, 253, 253);
+    color: white;
+    font-size: 15px;
+    margin: 0;
+    position: static;
 }
