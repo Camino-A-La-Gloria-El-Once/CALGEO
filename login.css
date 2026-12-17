@@ -1,12 +1,12 @@
 body {
     background-color: #1A8831;
 }
-
+ 
 img{
     margin-left: 40%;
     margin-top:3%;
 }
-
+ 
 .login{
     width: 300px;
     margin: 0 auto;
@@ -16,7 +16,7 @@ img{
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     height: 300px;
 }
-
+ 
 h2 {
     text-align: center;
     color: #ffffff;
@@ -35,27 +35,27 @@ h2 {
    margin-right: 10%;
     border: none;
     border-radius: 5px;
-
+ 
     font-family: monospace, sans-serif;
 background-color: #21541d;
     font-family: monospace, sans-serif;
-
+ 
 }
-
+ 
 input {
-  background: transparent; 
+  background: transparent;
   border: none;            
-  outline: none;           
+  outline: none;          
   color: white;            
-  width: 100%;             
+  width: 100%;            
   font-family: monospace;
 }
-
+ 
 .password{
     width: 100%;
     padding: 10px;
    margin:0 auto;
-   margin-top: 50px;
+   margin-top: 20px;
   box-sizing: border-box;
     margin-bottom: 10px;
     border: none;
@@ -64,9 +64,62 @@ input {
    margin-right: 10%;
     border: none;
     border-radius: 5px;
-
+ 
     font-family: monospace, sans-serif;
 background-color: #21541d;
     font-family: monospace, sans-serif;
+ 
+}
+ 
+.ENTRAR{
+    font-family: "Press Start 2P", cursive;
+    font-size: 30px;
+    color: black;
+    background-color: #FFD600;
+    text-decoration: none;
+    border-radius: 20px;
+    padding: 10px 40px;
+    display: inline-block;
+    position: absolute;
+    top: 95%;
+    margin-left: 50px;
+}
+ 
+.ENTRAR a{
+    text-decoration: none;
+    color: black;
+    font-family: "Press Start 2P";
+}
+.Olvido{
+    position: absolute;
+    top: 89%;
+    margin-left: 48.5%;
+}
+.Olvido a{
+    color: rgb(253, 253, 253);
+}
+.Navegador {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 30px;
+}
 
+.titulo {
+    margin-right: auto;
+}
+
+.titulo h1 {
+    margin: 0;
+    color:white;
+    -webkit-text-stroke: 2px #FFD600;
+    font-size: 50px;
+}
+
+.Navegador a {
+    text-decoration: none;
+    color: black;
+    background-color: #FFD600;
+    padding: 10px 20px;
+    border-radius: 10px;
 }

@@ -1,0 +1,50 @@
+
+body {
+    background-color: #1A8831;
+}
+
+img {
+    margin-left: 40%;
+    margin-top: 3%;
+}
+
+.Registro {
+    width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #027d13;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height: 300px;
+}
+
+h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-family: monospace, sans-serif;
+}
+
+.correo, .password, .username {
+    width: 100%;
+    padding: 10px;
+    margin: 0 auto 10px auto;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 5px;
+    font-family: monospace, sans-serif;
+    background-color: #21541d;
+}
+
+.password {
+    margin-top: 50px;
+}
+
+input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    font-family: monospace;
+}
