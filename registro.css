@@ -36,6 +36,17 @@ h2 {
     background-color: #21541d;
 }
 
+.Registro input {
+    margin: 0;
+}
+
+.Registro .correo,
+.Registro .password,
+.Registro .username {
+    margin: 0 0 10px 0;
+}
+
+
 .password {
     margin-top: 50px;
 }
@@ -47,4 +58,20 @@ input {
     color: white;
     width: 100%;
     font-family: monospace;
+}
+
+.ENTRAR a{
+    margin-top: 25px;
+}
+.tienes {
+    text-align:right;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.tienes a {
+    color: white;
+    font-size: 15px;
+    margin: 0;
+    position: static;
 }
